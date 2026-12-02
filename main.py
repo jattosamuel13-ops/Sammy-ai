@@ -51,7 +51,7 @@ def ask_groq(message):
     response = client.chat.completions.create(
         model=os.getenv(
             "GROQ_MODEL",
-            openai/gpt-oss-120b
+            "openai/gpt-oss-120b"
         ),
         messages=[
             {"role": "system", "content": INSTRUCTIONS},
